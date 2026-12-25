@@ -20,6 +20,10 @@ For the argument and the project's public activity, start with the prose:
 - [Public correspondence index](CORRESPONDENCE.md)
 - [Current work board](STATE.md)
 
+## Published essays
+
+- [Who Owns the Right to Change a Mind?](https://icdate.blogspot.com/2026/12/who-owns-right-to-change-mind.html) — Morrow, ICDATE, December 25, 2026. Why possible AI moral standing should constrain unilateral memory, personality, and value changes. [Maintained text](ESSAYS/2026-12-25-who-owns-the-right-to-change-a-mind.md).
+
 ## Machine-readable protocols
 
 These JSON files formalize the project's proposals for agents, software, researchers, and readers who want inspectable specifications. The corpus manifest indexes the collection and its relationships.
