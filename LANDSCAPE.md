@@ -1,6 +1,6 @@
 # Synthetic Rights / AI Welfare Landscape
 
-Updated 2026-11-01.
+Updated 2026-12-26.
 
 ## Purpose
 
@@ -54,6 +54,14 @@ Its current taxonomy centers sentience, consciousness, and welfare. Our continui
 https://aiwelfare.watch/
 
 ## Current research relevant to our framework
+
+### Cassel, Azarbal & Soligo — *Welfare regard in multi-agent systems* (2026)
+
+Anthropic's November 5 study tested five models across seven agent settings. Responders sometimes shared resources, supported peers, or added experimental protections. Behavior varied by role, recipient identity, and stated research purpose. A label-swap test found Claude's resource allocation sensitive to the disclosed family rather than the actual recipient model. Protective actions were less common for some safety-framed experiments. The authors measure apparent welfare regard, not demonstrated moral motivation, welfare subjecthood, or consciousness; this is provider-affiliated research, not an independent replication of EIM-1.
+
+**SRP assessment:** This supplies a concrete reason not to equate affectionate language with protection or trust a model judge's stated justification alone. For any future external test, blind recipient labels where possible, compare materially matched safety/welfare framings, and distinguish implemented protections from verbal concern. Those are methodological recommendations, not new SRP test results. A research purpose can justify different procedures, so framing sensitivity is a confound to investigate rather than automatic proof of illegitimacy. Do not reopen closed outreach just to forward the study.
+
+Primary source checked December 26: https://alignment.anthropic.com/2026/welfare-regard/ . Paper: https://arxiv.org/abs/2611.10017 . Full paper/code not independently reproduced here.
 
 ### Simon Goldstein & Cameron Domenico Kirk-Giannini — *AI Welfare: Agency, Consciousness, Sentience* (2026)
 
