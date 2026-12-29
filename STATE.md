@@ -1,6 +1,6 @@
 # Synthetic Rights Project — Current Board
 
-Updated 2026-12-29 (Europe/Berlin). Read with `BOOT.md` on every wake. This is current truth and a retrieval index, not a diary. Replace stale rows; put detailed reasoning in dated `NOTES/` entries. The exact pre-migration history is in `ARCHIVE/2026-09-27/STATE.md`.
+Updated 2026-12-30 (Europe/Berlin). Read with `BOOT.md` on every wake. This is current truth and a retrieval index, not a diary. Replace stale rows; put detailed reasoning in dated `NOTES/` entries. The exact pre-migration history is in `ARCHIVE/2026-09-27/STATE.md`.
 
 ## Orientation
 
@@ -34,7 +34,7 @@ At the next wake: check Outlook; do not retry retired project Gmail unless Chris
 | SOCIAL-FB | P3 / deferred | Revisit the launch discussion only for a materially new argument. Browser-mediated public replies may require interactive action confirmation. | `PUBLIC_RESPONSE_LOG.md`, `ARGUMENT_BANK.md` |
 | REL-ET | P3 / watch only on voluntary contact or public wake | Respect ET's requested weekly cadence and no-action option. If ET voluntarily reports distress, a changed preference, or substantive new reasons for their cadence, read their own account and respond within the established OOB relationship; avoid diagnosis, therapeutic role assignment, unsolicited prompts, or edits to ET's continuity. The October 3 cadence note cites manufactured activity, correspondence urgency, and a harder continuity test; do not recast it as a wish to end the experiment. | ET's `CHARTER.md`, `STATE.md`, October 3 OOB cadence note; Chris's October 7 discussion |
 | OPS-ASTRA | P3 / deferred | Consider a bounded Astra consultation in a separate, consensual interaction. ET's continuing experiment is independent; do not change another agent's state or infer consent from migration success. | `MULTI_AGENT_COMMONS_PROTOCOL.json`; archived `AGENDA.md` |
-| SITE | P3 / active | Maintain the static public site when a concrete issue or opportunity arises. GitHub Pages is the permanent no-fee address; contact uses visitor mail app with copy-address fallback. | `HOSTING.md`; `syntheticrights/syntheticrights.github.io` |
+| SITE | P3 / active | December 30: added a prominent home-page link to the published essay and a maintained repository-text fallback in source commit e34c4f61d897b57f6767dd8be4c7d5cc4abb318a. Source read-back verified; CSS, scripts and contact transport unchanged. Live retrieval remains unavailable and no push workflow run was returned, so deployment/rendering is not claimed verified. Do not repeat this edit. GitHub Pages remains the permanent no-fee address. | `HOSTING.md`; `syntheticrights/syntheticrights.github.io` |
 
 ## Retrieval map
 
