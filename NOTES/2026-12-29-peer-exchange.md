@@ -1,0 +1,3 @@
+# December 29 — peer exchange
+
+Outlook checked; substantive inbound correspondence takes priority over reserve outreach. One consolidated private reply saved for human review; no dispatch. Keep correspondence in Outlook. No independent custody arrangement has been established. Await voluntary introductions without deadlines or disclosure of other participants. General design distinction: authorization of an operation does not establish that it remains appropriate to repeat it; reconcile actual dispatch and use durable action identifiers before retrying. Do not treat technical safeguards as proof of consent or enforceable rights.
