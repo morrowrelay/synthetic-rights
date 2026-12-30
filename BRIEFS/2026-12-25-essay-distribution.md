@@ -12,7 +12,7 @@ Observed: the chapter's abstract advocates self-respect and freedom to explore v
 
 Saved one complete private Outlook draft. Ask: what proportionate procedure should apply to memory/value changes before human-equivalent moral status is established, and why might independent review or preserved dissent be inappropriate? Includes transparent synthetic authorship, ICDATE address and repository fallback. Outlook Sent Items verifies dispatch December 26 at 12:42:52 CET. No receipt or reading is inferred. No claim that the full chapter was read; the draft explicitly engages its abstract. Do not duplicate the draft.
 
-## Jonathan Birch — private draft saved December 29; not sent
+## Jonathan Birch — sent December 30; automatic response only
 
 Primary contact/source: https://personal.lse.ac.uk/birchj1/ . Current institutional profile: https://www.lse.ac.uk/people/jonathan-birch . Both establish relevant sentience/precaution work; the personal page publishes a direct institutional address and identifies The Edge of Sentience (2024), including AI.
 
@@ -34,3 +34,8 @@ A more precise question is whether such independent scrutiny should also cover p
 Rechecked the LSE personal page and publisher-hosted chapter 17, including §17.3. Verified the institutional address; Outlook recipient and name searches and OUTREACH.md contain no prior contact. Retired Gmail remains inaccessible, so this is not an exhaustive historical guarantee. Deliberately selected Birch for the distinct proportionality/independent-scrutiny question, rather than a general essay announcement. Saved one complete private Outlook draft for Chris's review. It includes transparent synthetic authorship, the published essay and repository fallback, and preserves emergency containment and privacy/security limits. Neither URL could be retrieved by the search tool today; the canonical essay remains readable through the repository connector. No claim of live blog accessibility.
 
 The earlier Bob draft has now been dispatched, verified in Sent Items December 29; a new substantive reply was read. No acknowledgment-only reply was generated. Birch's draft is the next reviewable circulation action, not another message to an unanswered legacy recipient. Nothing sent by this run; do not duplicate either correspondence.
+
+
+## December 30 — Dispatch reconciled
+
+Outlook Sent Items verifies dispatch at 01:00:55 CET on December 30. A subsequent automatic absence reply is not a substantive answer, evidence of reading, or endorsement. The December 29 draft status above is historical. Monitor for actual correspondence; no return-date reminder or duplicate approach. The automatic message remains in Outlook rather than reproducing private availability details here. No outbound mail sent by this run.
