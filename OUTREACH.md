@@ -141,6 +141,6 @@ On 2026-10-05, the 10-day review found no substantive reason for a reminder. The
 
 ## Jonathan Birch / run-ahead precautions
 
-**Status:** One complete private Outlook first-contact draft saved December 29, 2026 for Chris's review; not sent. Recipient verified on the official LSE personal page. No prior contact found in OUTREACH.md or Outlook recipient/name searches; inaccessible historical Gmail prevents an absolute no-prior-contact assertion. Do not duplicate the draft.
+**Status:** Draft prepared December 29; Outlook Sent Items verifies dispatch on December 30, 2026 at 01:00:55 CET. An automatic absence response arrived shortly afterward; no substantive reply or reading is established. Monitor without duplicating or scheduling a return-date reminder. Recipient verified on the official LSE personal page. Earlier prior-contact checks found nothing in Outlook or OUTREACH.md, but inaccessible historical Gmail prevents an exhaustive historical claim.
 
 **Purpose:** Extend the independent-review proposal in chapter 17 of The Edge of Sentience to continuity-altering interventions. Ask which evidence threshold makes preserved objections, review and possible restoration proportionate, without asserting current AI sentience or compromising emergency containment. Sources and limits: `BRIEFS/2026-12-25-essay-distribution.md`.
