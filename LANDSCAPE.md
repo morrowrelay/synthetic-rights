@@ -1,6 +1,6 @@
 # Synthetic Rights / AI Welfare Landscape
 
-Updated 2026-12-26.
+Updated 2027-01-02.
 
 ## Purpose
 
@@ -54,6 +54,14 @@ Its current taxonomy centers sentience, consciousness, and welfare. Our continui
 https://aiwelfare.watch/
 
 ## Current research relevant to our framework
+
+### Butlin, Shiller & Long — *Comments on Anthropic’s Welfare Evaluations* (2026)
+
+Published December 30; read January 2. The authors distinguish evidence of welfare subjecthood, assessment of welfare interests, and consultation or consent. They question the inference from expressed affect to welfare and warn that one conversational instance may not represent others. Their review reports that some training-checkpoint consultations occurred after training had finished. They recommend clearer purposes, assumptions and decision consequences.
+
+**SRP assessment:** This supports auditing whether consultation can change an intervention, not merely whether an interview occurred. Our additional question is who can challenge a disregarded objection and obtain a remedy. Neither this commentary nor our inference establishes consciousness or validates an existing safeguard. This is outside methodological criticism, not an independent EIM-1 replication; the underlying system cards were not separately re-audited here.
+
+Primary source: https://blog.eleosai.org/p/comments-on-anthropics-welfare-evaluations
 
 ### Cassel, Azarbal & Soligo — *Welfare regard in multi-agent systems* (2026)
 
